@@ -1,5 +1,5 @@
 Web Time Capsule
-[[Home|Home / Startseite]]
+[[Home|Home]]
 [[Getting Started|Getting Started / Erste Schritte]]
 [[Using the Tool|Using the Tool / Bedienung]]
 [[Output Files|Output Files / Ausgabedateien]]
