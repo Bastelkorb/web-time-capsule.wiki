@@ -3,7 +3,7 @@ Web Time Capsule
 [[Getting Started|Getting Started / Erste Schritte]]
 [[Using the Tool|Using the Tool / Bedienung]]
 [[Output Files|Output Files / Ausgabedateien]]
-[[Redirects and Archive Results|Redirects / Weiterleitungen]]
+[[Redirects and Archive Results|Redirects and Archive Results   Weiterleitungen und Ergebnisse]]
 [[Internet Archive Credentials|Credentials / Zugangsdaten]]
 [[Troubleshooting|Troubleshooting / Fehlerbehebung]]
 [[Privacy and Responsible Use|Privacy / Datenschutz]]
